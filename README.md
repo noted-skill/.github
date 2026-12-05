@@ -1,3 +1,4 @@
+<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/37801dbc-1f0f-4834-8ec2-21488b88cd5a" />
 
 <h1 align="center">noted</h1>
 
